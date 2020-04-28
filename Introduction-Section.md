@@ -1,5 +1,5 @@
 # Introduction
-In this project I'm going to develop and test a real time OS that run pre-compiled tasks in a round robin scheduling. For achieve this, we need some configuration for:
+For complet an OS, we need some configuration for:
 
 * UART communication
 
@@ -13,7 +13,8 @@ In this project I'm going to develop and test a real time OS that run pre-compil
 
 * Support for multicore.
 
-This wiki contains the documentation of the code in the repo, divided in the differents stages of development. Also, there is some information about my compiler and emulator.
+This concepts are used in several stages of development.
+
 # Stages of development
 
 ### [Hello world!](/00_helloWorkd/hw.md)
@@ -27,11 +28,3 @@ This wiki contains the documentation of the code in the repo, divided in the dif
 ### [Scheduling](/04_SCHED/sched.md)
 
 ### [Userland](/04_SCHED/sched.md)
-# Bibiliograpy and reference
-Some code is from the following repositories:
-
-* [Matyukevich repo](https://github.com/s-matyukevich/raspberry-pi-os) there is a design for a Raspberry pi general porpuse OS.
-
-* [bztsrc repo](https://github.com/bztsrc/raspi3-tutorial) contains some OS concepts.
-
-In the other hand, the round robin scheduling implementation is from [ZeOS-SO2](https://github.com/MisterBigThor/so2FIB), a OS designed and developed for a subject int UPC-Facultat Informatica de Barcelona.
