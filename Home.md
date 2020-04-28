@@ -1,9 +1,9 @@
+### Introduction
 In this project I'm going to develop and test a real time OS for the raspberry Pi 3, that run pre-compiled tasks in a round robin scheduling.
-
 
 This wiki contains the documentation of the code in the repo, divided in the differents stages of development. Also, there is some information about my compiler and emulator.
 
-# Bibiliograpy and reference
+### Bibiliograpy and reference
 Some code is from the following repositories:
 
 * [Matyukevich repo](https://github.com/s-matyukevich/raspberry-pi-os) there is a design for a Raspberry pi general porpuse OS.
