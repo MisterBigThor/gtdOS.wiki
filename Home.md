@@ -1,3 +1,5 @@
+This is the wiki for the gtdOS
+
 ### Introduction
 In this project I'm going to develop and test a real time OS for the raspberry Pi 3, that run pre-compiled tasks in a round robin scheduling.
 
@@ -10,4 +12,4 @@ Some code is from the following repositories:
 
 * [bztsrc repo](https://github.com/bztsrc/raspi3-tutorial) contains some OS concepts.
 
-In the other hand, the round robin scheduling implementation is from [ZeOS-SO2](https://github.com/MisterBigThor/so2FIB), a OS designed and developed for a subject int UPC-Facultat Informatica de Barcelona.
+In the other hand, the round robin scheduling implementation is from [ZeOS](https://github.com/MisterBigThor/so2FIB), a OS designed and developed for a subject int UPC-Facultat d'informática de Barcelona.
