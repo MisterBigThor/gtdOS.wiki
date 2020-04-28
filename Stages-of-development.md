@@ -1,4 +1,4 @@
-# Stages of development
+
 
 ### [Hello world!](/00_helloWorkd/hw.md)
 
