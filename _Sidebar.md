@@ -5,6 +5,6 @@
     * [GPIO]()
     * [Multicore]()
     * [Entry the OS - Interrupts]()
-    * [Scheduling]()
+    * [Scheduling](https://github.com/MisterBigThor/gtdOS/wiki/Scheduling)
     * [Userland]()
 * [Going further]()
