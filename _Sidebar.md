@@ -2,6 +2,7 @@
 * [Introduction](https://github.com/MisterBigThor/gtdOS/wiki/Introduction-Section)
 * [Stages of evelopment](https://github.com/MisterBigThor/gtdOS/wiki/Stages-of-development)
     * [Hello world with UART](https://github.com/MisterBigThor/gtdOS/wiki/Hello-world!)
+    * [Qemu and gdb](https://github.com/MisterBigThor/gtdOS/wiki/Qemu---GDB)
     * [Multicore]()
     * [Entry the OS - Interrupts]()
     * [Scheduling](https://github.com/MisterBigThor/gtdOS/wiki/Scheduling)
