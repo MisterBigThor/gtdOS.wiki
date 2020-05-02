@@ -1,12 +1,20 @@
-This is the wiki for the gtdOS. A real time OS.
+This is the wiki for this repository, this is a project for a Real-Time subject from the UPC-Facultat d'informática de Barcelona.
 
 ### Introduction
-In this project I'm going to develop and test a real time OS for the raspberry Pi 3, that run pre-compiled tasks in a round robin scheduling.
+In this project I'm going to develop and test a real time OS for the raspberry Pi 3, that run pre-compiled tasks in a round robin scheduling. For this OS, we need code for:
 
-This wiki contains the documentation of the code in the repo, divided in the differents stages of development. Also, there is some information about the use of the compiler and emulator.
+* UART communication
+* Interface to work with the GPIO pins
+* Memory Management
+* Timers and interrupts management
+* Task management and scheduling
+* Support for multicore.
+* System calls for safety and efficiency usage of the hardware.
 
-The right panel contains all the information, divided by the diferents stage of development. 
-### Bibiliograpy and reference
+This concepts are designed in stages of development. This wiki contains information about my designs and some implementation details. Also, there is some information about the use of the compiler and emulator.
+
+The right panel contains all the information, divided by the different stage of development. 
+### Bibliography and reference
 Some code is from the following repositories:
 
 * In [Matyukevich repository](https://github.com/s-matyukevich/raspberry-pi-os) there is a design for a Raspberry pi general purpose OS.
