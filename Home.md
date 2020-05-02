@@ -21,4 +21,4 @@ Some code is from the following repositories:
 
 * The [bztsrc repository](https://github.com/bztsrc/raspi3-tutorial) contains some OS concepts.
 
-In the other hand, the round robin scheduling implementation is from [ZeOS](https://github.com/MisterBigThor/so2FIB), a OS designed and developed for a subject int UPC-Facultat d'informática de Barcelona.
+In the other hand, some implementations and design features are from [ZeOS](https://github.com/MisterBigThor/so2FIB),a OS designed and developed for a subject int UPC-Facultat d'informática de Barcelona.
