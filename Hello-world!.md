@@ -6,7 +6,7 @@ There are a few important files to perform a boot:
 * boot.S : Is the first code to be runned, here be need to prepare some parameters and setups.
 * linker.ld : This file contains instructions for the compiler and define some memory regions.
 * kernel.c : here it is the main method, called by the boot.S
-
+For detailed reference, read the [booting process](https://github.com/MisterBigThor/gtdOS/wiki/Boot-process) section.
 With this files correctly programmed, the linker puts the boot.S at the address 0x0 and the CPU starts running this file. When the setup is completed, the boot.S jumps to the kernel.c main method and here it's possible to interact with the memory positions and peripherals.
 ### The GPIO interface
 The next step is a lecture of the [ARM-peripherals manual](https://github.com/MisterBigThor/gtdOS/blob/master/documentation/BCM2835-ARM-Peripherals.pdf) and design some interface to work with the GPIO pins and the UART module. 
