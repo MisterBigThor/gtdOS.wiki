@@ -19,6 +19,18 @@ After that, we need to control if the current task has run out all the quantum, 
 For change the context, an assembler entry is needed, because we need to restore the values of all the safety registers and the PC. This entry will be called by the scheduler if a task switch is required.
 
 ## Implementation
+The first step is define a task element, that contains the following fields:
+````c
+typedef struct task{
+    struct cpu_context myContext; //Context
+    tid tid;                	  //Task IDentifier
+    task_info myInfo;             //Some statics
+    int quantumLeft;              //Quantum left
+    bool preemption_enable;       //True for avoid context switch
+    enum state state;             //Actual state of the task (RUN, READY, BLOCKED)
+    list anchor;
+}task;
+````
 
 ***
 ## All together
