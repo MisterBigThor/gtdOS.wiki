@@ -19,7 +19,7 @@ After that, we need to control if the current task has run out all the quantum, 
 For change the context, an assembler entry is needed, because we need to restore the values of all the safety registers and the PC. This entry will be called by the scheduler if a task switch is required.
 
 ## Implementation
-The first step is define a task element, that contains the following fields:
+The first step is define a [task](https://github.com/MisterBigThor/gtdOS/blob/master/04_SCHED/include/task.h), that contains the following fields:
 ````c
 typedef struct task{
     struct cpu_context myContext; //Context
@@ -28,10 +28,19 @@ typedef struct task{
     int quantumLeft;              //Quantum left
     bool preemption_enable;       //True for avoid context switch
     enum state state;             //Actual state of the task (RUN, READY, BLOCKED)
-    list anchor;
 }task;
 ````
+Once a task is created, we need to create the task. A task is defined by the code/instructions and the arguments/parameters, so the interface:
+````c
+sys_response init_task(void * fn, void * data);
+````
+In addition the task managment, we need some structures and policy for the scheduling process:
+* ready Queue : Here the task wait in order to a quantum of CPU. 
+* next task policy : In this case, the next in the ready queue. The ``sched_next_rr()`` search in this queue for the next task to be executed.
+* nTask : A counter for design a unique TID to all the new tasks.
+* quantumLeft : Remaining quantum for a context switch. In every timer tick, this variable is decremented.
+* need replacement : Condition for search the next task. In this case, is the quatum is 0 and the preemption is enabled
+timerNotify : The timer interrupt routine calls here for execute the schedule logic.
 
-***
 ## All together
 In this point, the OS can run several threads, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
