@@ -25,7 +25,7 @@ level levelPin(int pin);
 ````
 ### The UART module
 With this interface, configure the UART module, with the manual instructions is quite simple. 
-The ``uart_init()`` method configures the UART module to 115200 Bauds and other calls to perform reading and writting to the UART channel we're added.
+The ``uart_init()`` method configures the UART module to 115200 Bauds and other calls to perform reading and writting to the UART channel we're added to the uart.c file.
 
 ### Emulating & Debugging
 In [this](https://github.com/MisterBigThor/gtdOS/wiki/Qemu-and-GDB) section, there are some realted information about the Qemu and gdb-multiarch using.There are some important facts to take care about.
