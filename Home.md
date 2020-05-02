@@ -1,4 +1,4 @@
-This is the wiki for this repository, this is a project for a Real-Time subject from the UPC-Facultat d'informática de Barcelona.
+This is the wiki for this repository, this is a project for a Real-Time subject from the UPC-Facultat d'informàtica de Barcelona.
 
 ### Introduction
 In this project I'm going to develop and test a real time OS for the raspberry Pi 3, that run pre-compiled tasks in a round robin scheduling. For this OS, we need code for:
