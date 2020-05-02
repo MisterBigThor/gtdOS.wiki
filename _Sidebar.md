@@ -1,5 +1,4 @@
 * [Home](https://github.com/MisterBigThor/gtdOS/wiki)
-* [Introduction](https://github.com/MisterBigThor/gtdOS/wiki/Introduction-Section)
 * [Stages of development](https://github.com/MisterBigThor/gtdOS/wiki/Stages-of-development)
     * [Hello world with UART](https://github.com/MisterBigThor/gtdOS/wiki/Hello-world!)
         * [Booting process](https://github.com/MisterBigThor/gtdOS/wiki/boot-implementation)
