@@ -1,6 +1,9 @@
-In this section, the first objective is to display a Hello world missatge through UART communication. The working directory is [here](https://github.com/MisterBigThor/gtdOS/tree/master/01_UART).
-There are a few important files to perform a boot and send messages:
-* boot.S : Is the first code to be runned, here be need to prepare some parameters.
+In this section, the first objective is to display a Hello world missatge through UART communication. The working directory is [here](https://github.com/MisterBigThor/gtdOS/tree/master/01_UART). 
+
+In order to achieve this objective, is needed to understand all the necessary code.
+## Booting process 
+There are a few important files to perform a boot:
+* boot.S : Is the first code to be runned, here be need to prepare some parameters and setups.
 * linker.ld : This file contains instructions for the compiler and define some memory regions.
 * kernel.c : here it is the main method, called by the boot.S
 
