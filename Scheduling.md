@@ -14,6 +14,7 @@ A task is defined by the PC register, the SP and the safety-registers (a convent
 The scheduling logic is called every time a timer interrupt occurs. In this code, we need to update the 
 scheduling data (in our case the Quantum but we can add other variables).
 After that, we need to control if the current task has run out all the quantum, in that case, we need to  search a new task to run and change the execution context
+Also, for this Real Time OS, a task can control the preemption (in the future will be implemented). This is a very important feature, because for some uses is important to don't allow it.
 
 ### Jumping to a new state - Task switch
 For change the context, an assembler entry is needed, because we need to restore the values of all the safety registers and the PC. This entry will be called by the scheduler if a task switch is required.
@@ -39,8 +40,13 @@ In addition the task managment, we need some structures and policy for the sched
 * next task policy : In this case, the next in the ready queue. The ``sched_next_rr()`` search in this queue for the next task to be executed.
 * nTask : A counter for design a unique TID to all the new tasks.
 * quantumLeft : Remaining quantum for a context switch. In every timer tick, this variable is decremented.
-* need replacement : Condition for search the next task. In this case, is the quatum is 0 and the preemption is enabled
-timerNotify : The timer interrupt routine calls here for execute the schedule logic.
+* need replacement : Condition for search the next task. In this case, is the quantum is 0 and the preemption is enabled. The ``needs_sched_rr()`` implements this feature.
+* idle task: This task is the one if we need a replacement and the ready queue is empty.
+
+The ``init_schedulign()`` method initialize all the necessary structures.
+For perform a context switch, I use the assembler entry ``cpu_switch_to(prev, next)``, this assembler instructions restore all the registers saved before. 
+In order to maintain the structures updated, so the ``update_process_state_rr()`` is called, here the current and ready queues are changed.
+
 
 ## All together
 In this point, the OS can run several threads, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
