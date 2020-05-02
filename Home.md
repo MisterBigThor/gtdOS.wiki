@@ -1,4 +1,4 @@
-This is the wiki for the gtdOS
+This is the wiki for the gtdOS. A real time OS.
 
 ### Introduction
 In this project I'm going to develop and test a real time OS for the raspberry Pi 3, that run pre-compiled tasks in a round robin scheduling.
