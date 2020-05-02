@@ -22,4 +22,4 @@ For change the context, an assembler entry is needed, because we need to restore
 
 ***
 ## All together
-
+In this point, the OS can run several threads, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
