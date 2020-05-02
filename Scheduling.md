@@ -21,5 +21,10 @@ For change the context, an assembler entry is needed, because we need to restore
 
 ## Implementation
 For a detailed implementation, about all the design concepts from above you can read the [page](https://github.com/MisterBigThor/gtdOS/wiki/Scheduling-implementation) about.
+
 ## All together
-In this point, the OS can run several threads, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
+In this point, the OS can run several threads/tasks, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
+For the moment, the OS works like this:
+<append transaction graph>
+
+The next step is to define some system calls (SYSCALL) and a user space to allow a user to use this OS in a safety mode.
