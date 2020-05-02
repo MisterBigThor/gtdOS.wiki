@@ -3,15 +3,17 @@ For complet an OS, we need some configuration for:
 
 * UART communication
 
-* API to work with the GPIO pins
+* Interface to work with the GPIO pins
 
-* Memory Managment
+* Memory Management
 
-* Timers and interrupts managment
+* Timers and interrupts management
 
-* Task managment and scheduling
+* Task management and scheduling
 
 * Support for multicore.
+
+* System calls for safety and efficiency usage of the hardware.
 
 This concepts are used in several stages of development.
 
