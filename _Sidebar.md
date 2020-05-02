@@ -1,5 +1,5 @@
 * [Home](https://github.com/MisterBigThor/gtdOS/wiki)
-* [Stages of development](https://github.com/MisterBigThor/gtdOS/wiki/Stages-of-development)
+* Stages of development
     * [Hello world with UART](https://github.com/MisterBigThor/gtdOS/wiki/Hello-world!)
         * [Booting process](https://github.com/MisterBigThor/gtdOS/wiki/boot-implementation)
     * [Qemu and gdb](https://github.com/MisterBigThor/gtdOS/wiki/Qemu-and-GDB)
