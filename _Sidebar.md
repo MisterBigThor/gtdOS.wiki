@@ -6,5 +6,6 @@
     * [Multicore]()
     * [Entry the OS - Interrupts]()
     * [Scheduling](https://github.com/MisterBigThor/gtdOS/wiki/Scheduling)
+        * [Implementation](https://github.com/MisterBigThor/gtdOS/wiki/Scheduling-implementation)
     * [Userland]()
 * [Going further]()
