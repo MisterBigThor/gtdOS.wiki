@@ -5,6 +5,7 @@ In this project I'm going to develop and test a real time OS for the raspberry P
 
 This wiki contains the documentation of the code in the repo, divided in the differents stages of development. Also, there is some information about the use of the compiler and emulator.
 
+The right panel contains all the information, divided by the diferents stage of development. 
 ### Bibiliograpy and reference
 Some code is from the following repositories:
 
