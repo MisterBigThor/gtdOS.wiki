@@ -5,7 +5,8 @@ This task distribution assign a certain time to each task (named Quantum); after
 
 For a example, you can watch the following [link](https://github.com/MisterBigThor/gtdOS/blob/master/04_SCHED/gtdOS.png).
 ## Design
-For design this Round Robin, we need a data structure that saves a certain state of a task, some logical control for the scheduling process and the capability for change the machine state.
+For design this Round Robin, we need a data structure that saves a certain state of a task, some logical control for the scheduling process and the capability for change the machine state. 
+Also, is important to save some statics for a task, like the total ticks, total time elapsed, total transitions from ready to run, to be able to perform some perform analytic and adjust the Quantum. 
 
 ### The task struct
 A task is defined by the PC register, the SP and the safety-registers (a convention designs x19 to x30 safety registers). Our task struct needs to save this registers in memory with some control and identification information, useful for the scheduling logic.
@@ -23,8 +24,10 @@ For change the context, an assembler entry is needed, because we need to restore
 For a detailed implementation, about all the design concepts from above you can read the [page](https://github.com/MisterBigThor/gtdOS/wiki/Scheduling-implementation) about.
 
 ## All together
-In this point, the OS can run several threads/tasks, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
+In this point, the OS can run several threads/tasks, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed. Also, the choice of the Quantum is a very important factor, depending the use.
 For the moment, the OS works like this:
 <append transaction graph>
 
-The next step is to define some system calls (SYSCALL) and a user space to allow a user to use this OS in a safety mode.
+In addition, in real time it would be interesting to add a method to suggest the system a task switch.
+
+The next step is to define some system calls (SYSCALL) and a user space to allow a user run code in a safety mode and programed in a high-level.
