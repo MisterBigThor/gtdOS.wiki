@@ -45,8 +45,8 @@ In addition the task managment, we need some structures and policy for the sched
 
 The ``init_schedulign()`` method initialize all the necessary structures.
 For perform a context switch, I use the assembler entry ``cpu_switch_to(prev, next)``, this assembler instructions restore all the registers saved before. 
-In order to maintain the structures updated, so the ``update_process_state_rr()`` is called, here the current and ready queues are changed.
+In order to maintain the structures updated, the task switch manages the states and the ready queue
 
-
+All the schedule logic is inside [taskscheduling.c](https://github.com/MisterBigThor/gtdOS/blob/master/04_SCHED/src/taskscheduling.c) and [taskscheduling.h](https://github.com/MisterBigThor/gtdOS/blob/master/04_SCHED/include/taskScheduling.h) files.
 ## All together
 In this point, the OS can run several threads, that share memory (there isn't any restrictions about) and resources (UART). For avoid data-races in the future a synchronization API for lock/unlock resources is needed.
